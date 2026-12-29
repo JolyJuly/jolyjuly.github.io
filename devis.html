@@ -47,12 +47,12 @@ button:hover{background:var(--ink);transform:translateY(-2px)}
 <h1>Demander un devis</h1>
 <p class="intro">Décrivez-moi votre envie : la pampille, les couleurs, le métal, l'occasion. Je vous réponds avec un prix et un délai.</p>
 
-<form action="https://formsubmit.co/contact@jolyjuly.fr" method="POST">
-<input type="hidden" name="_subject" value="Nouvelle demande de devis – jolyjuly.fr">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://jolyjuly.fr/merci">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="b72b9a27-611b-40f9-8e8d-37f0907272b6">
+<input type="hidden" name="subject" value="Nouvelle demande de devis – jolyjuly.fr">
+<input type="hidden" name="from_name" value="Site Joly July">
+<input type="hidden" name="redirect" value="https://jolyjuly.fr/merci">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
 <div><label for="prenom">Prénom</label><input id="prenom" name="Prénom" autocomplete="given-name" required></div>
 <div><label for="nom">Nom</label><input id="nom" name="Nom" autocomplete="family-name" required></div>
