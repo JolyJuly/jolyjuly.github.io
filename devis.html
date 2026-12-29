@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demander un devis – Joly July</title>
+<meta name="description" content="Demandez un devis pour une paire Joly July sur mesure : pampilles, métal, couleurs.">
+<link rel="icon" href="monogramme.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#f7f9fc;--ink:#1f3c5e;--blue:#2a5a8c;--soft:#5d82aa;--line:#c9dbec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;position:relative;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(30% 30% at 8% 12%,#b9d3ea 0,transparent 70%),radial-gradient(30% 30% at 92% 88%,#cfe0f1 0,transparent 70%);filter:blur(10px)}
+header{display:flex;align-items:center;justify-content:space-between;max-width:1000px;margin:0 auto;padding:16px 20px}
+header img{width:58px;height:58px}
+header a.back{color:var(--blue);text-decoration:none;font-size:15px}
+main{max-width:760px;margin:0 auto;padding:10px 20px 80px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(36px,6vw,52px);line-height:1.1;margin:6px 0 10px}
+.kicker{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--soft);margin:0}
+.intro{margin:0 0 28px}
+form{background:#fff;border-radius:22px;padding:30px;box-shadow:0 10px 34px rgba(31,60,94,.08);display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.full{grid-column:1/-1}
+label{display:block;font-weight:500;font-size:15px;margin-bottom:6px}
+label span{color:var(--soft);font-weight:400}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+textarea{min-height:150px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#4b6584}
+.consent input{width:20px;min-height:20px;height:20px;margin-top:3px;flex:none}
+.hp{position:absolute;left:-9999px}
+button{grid-column:1/-1;justify-self:start;min-height:52px;padding:0 32px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:500 17px Jost,sans-serif;cursor:pointer;transition:background .15s,transform .15s}
+button:hover{background:var(--ink);transform:translateY(-2px)}
+.note{font-size:14px;color:#4b6584;margin-top:18px}
+@media(max-width:640px){form{grid-template-columns:1fr;padding:22px}}
+</style>
+</head>
+<body>
+<header>
+<a href="/" aria-label="Accueil Joly July"><img src="monogramme.svg" alt="Monogramme Joly July"></a>
+<a class="back" href="/#sur-mesure">← Retour au site</a>
+</header>
+<main>
+<p class="kicker">Sur mesure</p>
+<h1>Demander un devis</h1>
+<p class="intro">Décrivez-moi votre envie : la pampille, les couleurs, le métal, l'occasion. Je vous réponds avec un prix et un délai.</p>
+
+<form action="https://formsubmit.co/contact@jolyjuly.fr" method="POST">
+<input type="hidden" name="_subject" value="Nouvelle demande de devis – jolyjuly.fr">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://jolyjuly.fr/merci">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+<div><label for="prenom">Prénom</label><input id="prenom" name="Prénom" autocomplete="given-name" required></div>
+<div><label for="nom">Nom</label><input id="nom" name="Nom" autocomplete="family-name" required></div>
+<div><label for="email">E-mail</label><input id="email" type="email" name="email" autocomplete="email" required></div>
+<div><label for="tel">Téléphone</label><input id="tel" type="tel" name="Téléphone" autocomplete="tel" required></div>
+<div class="full"><label for="type">Votre projet <span>(facultatif)</span></label>
+<select id="type" name="Projet">
+<option>Paire sur mesure</option>
+<option>Montage sur métal précieux (argent 925, or)</option>
+<option>Paire réversible</option>
+<option>Cadeau</option>
+<option>Autre question</option>
+</select></div>
+<div class="full"><label for="msg">Votre demande</label><textarea id="msg" name="Demande" required placeholder="Ex. : une paire de fleurs bleu marine sur créoles dorées, pour un anniversaire fin février…"></textarea></div>
+<label class="consent full"><input type="checkbox" required> J'accepte que mes informations servent uniquement à répondre à ma demande.</label>
+<button type="submit">Envoyer ma demande</button>
+</form>
+<p class="note">Vous préférez écrire directement ? <a href="mailto:contact@jolyjuly.fr">contact@jolyjuly.fr</a></p>
+</main>
+</body>
+</html>
